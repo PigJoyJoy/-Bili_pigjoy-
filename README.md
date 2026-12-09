@@ -6,10 +6,10 @@
 
 ## 下载与安装
 
-| 平台 | 版本 | 安装要求 | 下载 |
-| --- | --- | --- | --- |
-| HarmonyOS | 8.27.3 | 未签名并存包，需签名后侧载 | [下载新版 HAP](https://github.com/PigJoyJoy/-Bili_pigjoy-/releases/download/build-2026-12-09/_8.27.3_Pigjoy.hap) |
-| Android | 9.22.0 | 已签名，适用于 `arm64-v8a` 设备 | [下载 APK](https://github.com/PigJoyJoy/-Bili_pigjoy-/releases/download/build-2026-12-09/iBiliPlayer_9.22.0_PigJoy.apk) |
+| 平台 | 版本 | 安装要求 |
+| --- | --- | --- |
+| HarmonyOS | 8.27.3 | 未签名并存包，需签名后侧载 |
+| Android | 9.22.0 | 已签名，适用于 `arm64-v8a` 设备 |
 
 ### HarmonyOS 8.27.3
 
